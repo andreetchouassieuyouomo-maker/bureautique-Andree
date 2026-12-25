@@ -1,0 +1,201 @@
+/* ========================================================= */
+/* Feuille de style du portfolio bureautique                 */
+/* Style papier fun : fond clair, cadres, bords arrondis     */
+/* Pas de degrade, pas d'emoji                               */
+/* ========================================================= */
+
+/* Reglages generaux du corps de page */
+body {
+    background-color: #f5f0e1;
+    color: #2b2b2b;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* En-tete du site */
+header {
+    background-color: #fdf8e8;
+    border-bottom: 3px solid #2b2b2b;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Titre principal */
+header h1 {
+    font-size: 2.2em;
+    margin: 0 0 10px 0;
+    letter-spacing: 1px;
+}
+
+/* Sous-titre de l'en-tete */
+header p {
+    font-style: italic;
+    margin: 0;
+}
+
+/* Menu de navigation */
+nav {
+    background-color: #fdf8e8;
+    border-bottom: 2px dashed #2b2b2b;
+    padding: 10px 20px;
+}
+
+/* Liste du menu sans puces */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Elements du menu alignes horizontalement */
+nav li {
+    display: inline-block;
+    margin: 5px 15px;
+}
+
+/* Liens du menu */
+nav a {
+    color: #2b2b2b;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border: 2px solid #2b2b2b;
+    border-radius: 8px;
+    background-color: #fffbe9;
+}
+
+/* Effet au survol des liens du menu */
+nav a:hover {
+    background-color: #2b2b2b;
+    color: #fdf8e8;
+}
+
+/* Contenu principal centre avec une largeur maximale */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Blocs de section avec un style papier */
+section {
+    background-color: #fffbe9;
+    border: 2px solid #2b2b2b;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 6px 6px 0 #2b2b2b;
+}
+
+/* Titres de section */
+section h2 {
+    border-bottom: 2px dashed #2b2b2b;
+    padding-bottom: 8px;
+    margin-top: 0;
+    font-size: 1.6em;
+}
+
+/* Sous-titres */
+section h3 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+/* Paragraphes */
+p {
+    margin: 10px 0;
+}
+
+/* Citation */
+blockquote {
+    border-left: 5px solid #2b2b2b;
+    background-color: #f5f0e1;
+    padding: 10px 20px;
+    font-style: italic;
+    margin: 20px 0;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Encadre astuce */
+aside {
+    background-color: #f5f0e1;
+    border: 2px dotted #2b2b2b;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Listes a puces classiques */
+ul {
+    padding-left: 25px;
+}
+
+/* Liste des travaux sans puces */
+.travaux {
+    list-style: none;
+    padding: 0;
+}
+
+/* Chaque travail est une carte */
+.travaux li {
+    background-color: #f5f0e1;
+    border: 2px solid #2b2b2b;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Liens generaux */
+a {
+    color: #2b2b2b;
+}
+
+/* Liens dans les travaux */
+.travaux a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 5px 12px;
+    background-color: #fffbe9;
+    border: 2px solid #2b2b2b;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Effet au survol des liens de travaux */
+.travaux a:hover {
+    background-color: #2b2b2b;
+    color: #fdf8e8;
+}
+
+/* Pied de page */
+footer {
+    background-color: #fdf8e8;
+    border-top: 3px solid #2b2b2b;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+
+/* Adaptation aux petits ecrans */
+@media (max-width: 600px) {
+
+    /* Le menu passe en colonne */
+    nav li {
+        display: block;
+        margin: 8px 0;
+    }
+
+    /* Le titre principal reduit */
+    header h1 {
+        font-size: 1.6em;
+    }
+
+    /* Les sections prennent moins de padding */
+    section {
+        padding: 15px;
+    }
+}
