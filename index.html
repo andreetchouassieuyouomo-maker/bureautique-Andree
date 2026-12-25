@@ -17,30 +17,53 @@
 
 <body>
 
-    <!-- En-tete du site : titre et navigation -->
-    <header>
-        <h1>Mon Portfolio Bureautique</h1>
-        <p>Un site realise dans le cadre du cours de bureautique</p>
+    <!-- ============================================= -->
+    <!-- EN-TETE : barre de navigation fixe            -->
+    <!-- ============================================= -->
+    <header class="entete">
+        <div class="entete-contenu">
+            <!-- Logo textuel du site -->
+            <a href="#" class="logo">Mon Portfolio</a>
+
+            <!-- Menu de navigation principal -->
+            <nav>
+                <ul class="menu">
+                    <li><a href="#presentation">Presentation</a></li>
+                    <li><a href="#bureautique">Bureautique</a></li>
+                    <li><a href="#travaux">Travaux</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <!-- Menu de navigation principal -->
-    <nav>
-        <ul>
-            <li><a href="#presentation">Presentation</a></li>
-            <li><a href="#bureautique">Le cours de bureautique</a></li>
-            <li><a href="#travaux">Mes travaux</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <!-- ============================================= -->
+    <!-- HERO SECTION : grande banniere d'accueil      -->
+    <!-- ============================================= -->
+    <section class="hero">
+        <div class="hero-contenu">
+            <h1>Bienvenue sur mon portfolio</h1>
+            <p class="hero-sous-titre">
+                Etudiant en bureautique, je presente ici mon parcours,
+                mes competences et les travaux realises durant l'annee.
+            </p>
+            <!-- Bouton d'action principal -->
+            <a href="#travaux" class="bouton bouton-principal">Voir mes travaux</a>
+            <!-- Bouton d'action secondaire -->
+            <a href="#contact" class="bouton bouton-secondaire">Me contacter</a>
+        </div>
+    </section>
 
-    <!-- Contenu principal du site -->
+    <!-- ============================================= -->
+    <!-- CONTENU PRINCIPAL                             -->
+    <!-- ============================================= -->
     <main>
 
         <!-- Section 1 : presentation personnelle -->
-        <section id="presentation">
+        <section id="presentation" class="bloc">
             <h2>Qui suis-je</h2>
             <p>
-                Je m'appelle Ton Nom et je suis etudiant en bureautique.
+                Je m'appelle Tchouassieu andree et je suis etudiant en bureautique.
                 Ce site me sert de portfolio pour presenter mon parcours,
                 mes competences et les travaux realises durant l'annee.
             </p>
@@ -48,7 +71,7 @@
                 J'aime apprendre de nouvelles choses, organiser mes idees
                 et creer des documents clairs et utiles.
             </p>
-            <!-- Bloc de citations pour un cote ludique -->
+            <!-- Citation encadree -->
             <blockquote>
                 Un bon document, c'est un document que l'on comprend
                 sans avoir besoin de l'expliquer.
@@ -56,32 +79,41 @@
         </section>
 
         <!-- Section 2 : avis sur le cours de bureautique -->
-        <section id="bureautique">
+        <section id="bureautique" class="bloc">
             <h2>Mon avis sur le cours de bureautique</h2>
             <p>
                 Le cours de bureautique m'a permis de decouvrir la suite Office
                 et de comprendre comment creer des documents professionnels.
             </p>
 
-            <!-- Liste des points positifs du cours -->
-            <h3>Ce que j'ai aime</h3>
-            <ul>
-                <li>Les exercices pratiques sur Word et Excel</li>
-                <li>La mise en page de documents</li>
-                <li>Les tableaux croises dynamiques</li>
-                <li>La creation de presentations</li>
-            </ul>
+            <!-- Grille de deux colonnes pour les listes -->
+            <div class="grille">
 
-            <!-- Liste des points a ameliorer -->
-            <h3>Ce que j'aimerais approfondir</h3>
-            <ul>
-                <li>Les styles avances dans Word</li>
-                <li>Les macros dans Excel</li>
-                <li>La gestion des images et des schemas</li>
-            </ul>
+                <!-- Colonne des points positifs -->
+                <div class="carte">
+                    <h3>Ce que j'ai aime</h3>
+                    <ul>
+                        <li>Les exercices pratiques sur Word et Excel</li>
+                        <li>La mise en page de documents</li>
+                        <li>Les tableaux croises dynamiques</li>
+                        <li>La creation de presentations</li>
+                    </ul>
+                </div>
 
-            <!-- Encadre pour un cote ludique -->
-            <aside>
+                <!-- Colonne des points a approfondir -->
+                <div class="carte">
+                    <h3>Ce que j'aimerais approfondir</h3>
+                    <ul>
+                        <li>Les styles avances dans Word</li>
+                        <li>Les macros dans Excel</li>
+                        <li>La gestion des images et des schemas</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Encadre astuce -->
+            <aside class="astuce">
                 <p>
                     Astuce : pour verifier l'orthographe de mes documents,
                     j'utilise Reverso et Antidote.
@@ -90,54 +122,100 @@
         </section>
 
         <!-- Section 3 : acces aux travaux realises -->
-        <section id="travaux">
+        <section id="travaux" class="bloc">
             <h2>Mes travaux</h2>
             <p>
                 Voici les travaux realises pendant le cours de bureautique.
                 Chaque travail est presente avec une courte description.
             </p>
 
-            <!-- Liste des travaux avec liens -->
-            <ul class="travaux">
-                <li>
+            <!-- Grille de cartes pour les travaux -->
+            <div class="grille">
+
+                <!-- Travail 1 : CV en ligne -->
+                <div class="carte">
                     <h3>CV en trois langues</h3>
                     <p>Mon CV en francais, neerlandais et anglais.</p>
-                    <a href="fichiers/cv-fr.pdf">Telecharger le CV en francais</a>
-                </li>
-                <li>
+                    <a href="https://andreetchouassieuyouomo-maker.github.io/CV/" class="bouton bouton-petit">Voir le CV</a>
+                </div>
+
+                <!-- Travail 2 : presentation PowerPoint -->
+                <div class="carte">
                     <h3>Presentation PowerPoint</h3>
                     <p>Analyse de la communication de trois etudiants.</p>
-                    <a href="fichiers/presentation.pptx">Telecharger la presentation</a>
-                </li>
-                <li>
-                    <h3>Exercices Excel</h3>
-                    <p>Mise en forme, tableaux croises dynamiques.</p>
-                    <a href="fichiers/exercices-excel.xlsx">Telecharger les exercices Excel</a>
-                </li>
-                <li>
-                    <h3>Exercices Word</h3>
-                    <p>Mise en page, styles, images, legendes.</p>
-                    <a href="fichiers/exercices-word.docx">Telecharger les exercices Word</a>
-                </li>
-            </ul>
+                    <a href="fichiers/presentation.pptx" class="bouton bouton-petit">Telecharger</a>
+                </div>
+
+            </div>
         </section>
 
         <!-- Section 4 : contact -->
-        <section id="contact">
+        <section id="contact" class="bloc">
             <h2>Contact</h2>
-            <p>Pour me contacter, utilise le lien ci-dessous.</p>
-            <ul>
-                <li><a href="mailto:ton.email@ephec.be">Envoyer un email</a></li>
-                <li><a href="https://www.ephec.be">Site de l'EPHEC</a></li>
-            </ul>
+            <p>Pour me contacter, utilise les liens ci-dessous.</p>
+            <div class="grille">
+
+                <!-- Carte email -->
+                <div class="carte">
+                    <h3>Email</h3>
+                    <p>Reponse rapide du lundi au vendredi.</p>
+                    <a href="mailto:ton.email@ephec.be" class="bouton bouton-petit">Envoyer un email</a>
+                </div>
+
+                <!-- Carte site EPHEC -->
+                <div class="carte">
+                    <h3>EPHEC</h3>
+                    <p>Le site officiel de mon ecole.</p>
+                    <a href="https://www.ephec.be" class="bouton bouton-petit">Visiter le site</a>
+                </div>
+
+            </div>
         </section>
 
     </main>
 
-    <!-- Pied de page -->
-    <footer>
-        <p>Site realise par Ton Nom, annee 2026-2027.</p>
-        <p>Ce site est responsive et user friendly.</p>
+    <!-- ============================================= -->
+    <!-- PIED DE PAGE PROFESSIONNEL                    -->
+    <!-- ============================================= -->
+    <footer class="pied">
+        <div class="pied-contenu">
+
+            <!-- Colonne 1 : identite -->
+            <div class="pied-colonne">
+                <h3>Mon Portfolio</h3>
+                <p>
+                    Site realise dans le cadre du cours de bureautique
+                    a l'EPHEC. Annee academique 2026-2027.
+                </p>
+            </div>
+
+            <!-- Colonne 2 : navigation rapide -->
+            <div class="pied-colonne">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="#presentation">Presentation</a></li>
+                    <li><a href="#bureautique">Bureautique</a></li>
+                    <li><a href="#travaux">Travaux</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne 3 : contact -->
+            <div class="pied-colonne">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:ton.email@ephec.be">ton.email@ephec.be</a></li>
+                    <li><a href="https://www.ephec.be">www.ephec.be</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Barre inferieure du footer -->
+        <div class="pied-bas">
+            <p>Site realise par Ton Nom. Tous droits reserves.</p>
+            <p>Responsive design et user friendly.</p>
+        </div>
     </footer>
 
 </body>
